@@ -35,6 +35,7 @@ def current_weather(lat, lon):
     response = requests.get(url)
     data = response.json()
 
+
     # Данная реализация приведена для api.weatherapi.com
     result = {
         'city': data['location']['name'],  # Город
